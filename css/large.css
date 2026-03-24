@@ -1,8 +1,11 @@
+/* ========================= */
+/* Desktop (1024px and up) */
+/* ========================= */
 @media only screen and (min-width: 1024px) {
 
     main {
         display: grid;
-        grid-template-columns: 2fr 1fr;
+        grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr);
         gap: 2rem;
         align-items: start;
     }
@@ -13,11 +16,10 @@
 
     aside {
         position: static;
+        transform: none;
         display: block;
         box-shadow: none;
-    }
-
-    aside.show {
-        display: block;
+        width: 100%;
+        max-width: none;
     }
 }

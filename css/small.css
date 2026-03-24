@@ -8,6 +8,7 @@ body {
     display: flex;
     flex-direction: column;
 }
+
 header {
     display: grid;
     grid-template-columns: auto 42px;
@@ -102,7 +103,7 @@ main {
     margin-bottom: .5rem;
     letter-spacing: 1px;
 }
-#weatherCard .Temperature {
+.Temperature {
     font-size: 3.5rem;   /* big */
     font-weight: 200;    /* thin */
 }
