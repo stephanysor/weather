@@ -1,0 +1,23 @@
+@media only screen and (min-width: 1024px) {
+
+    main {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 2rem;
+        align-items: start;
+    }
+
+    #weatherCard {
+        max-width: 100%;
+    }
+
+    aside {
+        position: static;
+        display: block;
+        box-shadow: none;
+    }
+
+    aside.show {
+        display: block;
+    }
+}

@@ -1,0 +1,24 @@
+@media only screen and (min-width: 600px) {
+
+    #weatherCard {
+        max-width: 500px;
+        margin: 1rem auto;
+    }
+
+    #weatherCard p {
+        font-size: 1.1rem;
+    }
+
+    .Temperature {
+        font-size: 2rem;
+    }
+
+    #weatherCard img {
+        width: 100px;
+    }
+
+    aside {
+        width: 50%;
+        left: 25%;
+    }
+}

@@ -1,0 +1,108 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;}
+
+/*  apply a natural box layout model to all elements  */
+* { -moz-box-sizing: border-box; -webkit-box-sizing: border-box; box-sizing: border-box; }
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    display: grid;
+    grid-template-columns: auto 42px;
+    align-items: center;
+    padding: .5rem 1rem;
+    background: rgba(255,255,255,0.3);
+    backdrop-filter: blur(6px);
+}
+header span:nth-child(2) {
+    padding: .5rem;
+}
+
+#town {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+aside{
+    display: none;
+}
+aside.show {
+    display: block;
+    
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+     padding: .5rem;
+}
+/* main layout */
+main {
+    padding: 1rem;
+}
+
+#weatherCard {
+    background: rgba(0, 0, 0, 0.25);
+    color: #fff;
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    text-align: center;
+    color: #fff;
+}
+
+#weatherCard p {
+    margin: .5rem 0;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+
+#weatherCard img {
+    width: 90px;
+    margin: 1rem 0;
+}
+
+/* aside (modal style) */
+aside {
+    position: fixed;
+    top: 20%;
+    left: 10%;
+    width: 80%;
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+/* input + button */
+input, button {
+    width: 100%;
+    margin-top: .5rem;
+    padding: .5rem;
+    font-size: 1rem;
+}
+/* make page take full height */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+
+/* main grows to push footer down */
+main {
+    flex: 1;
+}
+.Date {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: .5rem;
+    letter-spacing: 1px;
+}
+#weatherCard .Temperature {
+    font-size: 3.5rem;   /* big */
+    font-weight: 200;    /* thin */
+}
